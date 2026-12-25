@@ -1,0 +1,9 @@
+{
+  "name": "lecture08-pipeline",
+  "version": "1.0.0",
+  "description": "Lecture 08 Assignment",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
